@@ -1,0 +1,1 @@
+"""Recipe API application package."""
